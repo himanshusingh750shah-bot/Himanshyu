@@ -1,0 +1,6 @@
+{
+  "name": "Sankalp",
+  "description": "Habit recovery, streak tracker, and monthly log to quit compulsive habits, overcome urges with emergency relief, and track monthly progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
